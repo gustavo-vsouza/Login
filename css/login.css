@@ -1,0 +1,69 @@
+#login {
+    background-color: rgb(19, 19, 19);
+    border: solid 0.5px var(--verde);
+    border-radius: 25px;
+    box-shadow: 5px 5px 5px 5px var(--sombra);
+    display: flex;
+    flex-direction: column;
+    height: 600px;
+    margin-left: 33%;
+    margin-top: 5%;
+    text-align: center;
+    transition: 0.2s;
+    width: 500px;
+}
+
+.login__titulo {
+    font-family: var(--font);
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 3rem;
+    padding-top: 5rem;
+}
+
+.login__form {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.login__form_user {
+    font-size: 1.5rem;
+}
+
+.login__form_senha {
+    font-size: 1.5rem;
+    margin-top: 3rem;
+}
+
+.login__form_senhaInput, .login__form_userInput {
+    background: transparent;
+    border: solid 0.5px var(--verde);
+    border-radius: 5px;
+    color: white;
+    height: 1.5rem;
+    margin-top: 0.9rem;
+}
+
+.login__botao {
+    background: transparent;
+    border: solid 0.5px var(--verde);
+    border-radius: 5px;
+    color: var(--verde);
+    cursor: pointer;
+    font-family: var(--font);
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    margin-top: 1.5rem;
+    padding: 5px 5px;
+    transition: 0.5s;
+}
+
+.login__botao:hover {
+    background: var(--verde);
+    color: white;
+}
+
+.cadastrar {
+    margin-top: 1rem;
+}
